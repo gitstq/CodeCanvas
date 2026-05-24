@@ -1,0 +1,2 @@
+Pillow>=9.0.0
+Pygments>=2.12.0
